@@ -18,3 +18,4 @@ def model_service(temp_model_dir):
     y = np.arange(10)
     svc.train_and_save(X,y)
     return svc
+
